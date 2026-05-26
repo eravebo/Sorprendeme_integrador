@@ -1,0 +1,17 @@
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/BackendApplication.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/DataLoader.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/ManejadorDeErrores.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/WebConfig.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/controller/PedidoController.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/controller/ProductoController.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/controller/UsuarioController.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/model/DetallePedido.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/model/Pedido.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/model/Producto.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/model/Usuario.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/repository/PedidoRepository.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/repository/ProductoRepository.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/repository/UsuarioRepository.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/service/PedidoService.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/service/ProductoService.java
+/Users/evelynrave/Desktop/sorprendeme_integrador/backend/src/main/java/com/sorprendeme/backend/service/UsuarioService.java

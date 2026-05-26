@@ -1,0 +1,5 @@
+com/sorprendeme/backend/controller/UsuarioController.class
+com/sorprendeme/backend/WebConfig.class
+com/sorprendeme/backend/service/UsuarioService.class
+com/sorprendeme/backend/model/Usuario.class
+com/sorprendeme/backend/repository/UsuarioRepository.class
